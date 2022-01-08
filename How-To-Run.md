@@ -7,7 +7,7 @@
 2. Run the Ex4Main file and change the number case between 0-15.
 
 **second option**:
-clone the project from [here](https://github.com/Arieh-code/OOP-Ex4.git) navigate to Ex4Main and run the file 
+clone the project from [here] (https://github.com/Arieh-code/OOP-Ex4.git) navigate to Ex4Main and run the file 
 cases between 0-15. 
 
 ![Run-case](https://user-images.githubusercontent.com/68643157/148662919-70074eef-bbc0-4e6e-ae70-02c729bcc1e7.png)
